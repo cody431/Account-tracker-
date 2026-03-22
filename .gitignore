@@ -1,0 +1,11 @@
+# Secret vault — never commit the encrypted number
+.vault.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Google credentials
+*.json
+!requirements*.txt
